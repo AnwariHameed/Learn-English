@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:background="#3F51B5"
+    android:layout_height="match_parent"
+    tools:context="app.my.learnenglish.agreement">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Subject Verb Agreement"
+        android:layout_gravity="center"
+        android:textSize="8pt"
+        android:layout_marginTop="10dp"
+        android:padding="10dp"
+        android:textColor="#ff0000"
+        android:textStyle="bold">
+
+    </TextView>
+    <ScrollView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Subject-verb agreement is the grammatical rule that the verb or verbs in a sentence must match the number, person, and gender of the subject; in English, the verb needs to match just the number and sometimes the person. For example, the singular subject it and the plural subject they use different versions of the same verb\n
+Learning the rules for subject-verb agreement can be difficult at first, but with enough practice, you’ll find they start to make more sense.\n
+Basically, most subjects except third-person singular use the standard form of a verb in the present tense. \n
+The dogs roll in the mud. \nI need to catch my breath. \n
+You look like a celebrity! \n
+However, if the subject is third-person singular, you must use the singular form of the verb when speaking in the present tense. Most of the time, this means adding an -s to the end of the verb. \n
+The dog rolls in the mud. \n She needs to catch her breath. \nHe looks like a celebrity!\n
+How does subject-verb agreement work?\n In English, if a subject is singular, use the singular form of the verb; if the subject is plural, use the plural form of the verb.\n
+only exception to this rule is the verb be, which uses different forms based on both number and person. "
+ android:textStyle="bold"
+            android:padding="10dp"
+            android:textColor="@color/white"
+            android:layout_marginTop="10dp"
+            android:layout_gravity="center">
+
+        </TextView>
+    </ScrollView>
+
+</LinearLayout>

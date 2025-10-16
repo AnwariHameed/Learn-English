@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:background="?attr/bg"
+    android:orientation="vertical"
+
+    android:id="@+id/draw"
+    android:layout_height="match_parent"
+    tools:context="app.my.learnenglish.MainActivity">
+
+
+
+<FrameLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+   <com.google.android.material.floatingactionbutton.FloatingActionButton
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+      android:layout_gravity="bottom"
+       android:src="@drawable/menu"
+       android:backgroundTint="#ED7D31"
+       android:id="@+id/btn"
+
+
+
+       >
+   </com.google.android.material.floatingactionbutton.FloatingActionButton>
+
+
+   <androidx.viewpager.widget.ViewPager
+       android:layout_width="match_parent"
+       android:layout_height="match_parent"
+       android:id="@+id/pager"/>
+
+
+
+
+</FrameLayout>
+
+   <LinearLayout
+       android:background="@color/white"
+       android:layout_width="200dp"
+       android:layout_height="match_parent"
+      android:orientation="vertical"
+       android:layout_gravity="left"
+      >
+      <de.hdodenhof.circleimageview.CircleImageView
+          android:layout_width="130dp"
+          android:layout_height="130dp"
+         android:src="@drawable/b"
+
+          android:layout_gravity="center">
+
+      </de.hdodenhof.circleimageview.CircleImageView>
+
+      <ListView
+
+          android:id="@+id/lv"
+          android:layout_width="200dp"
+          android:layout_height="match_parent"
+          android:dividerHeight="0.3dp"
+
+          android:divider="@color/black"
+
+          android:layout_gravity="left"
+
+          android:entries="@array/headings"
+         />
+
+
+
+
+   </LinearLayout>
+
+
+
+
+
+
+</androidx.drawerlayout.widget.DrawerLayout>

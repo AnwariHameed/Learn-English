@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:background="#536DFE"
+    android:orientation="vertical"
+
+    android:layout_height="match_parent"
+    tools:context="app.my.learnenglish.gerunddata">
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="What Is a Gerund? – and Infinitive"
+        android:textStyle="bold"
+        android:textColor="#ff0000"
+        android:layout_gravity="center"
+
+        android:padding="10dp">
+
+
+
+
+
+    </TextView>
+    <ScrollView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="A gerund is generally formed with the addition of ‘-Ing’. It can be used flexibly in a sentence. It
+can be used to refer to actions and also to pose them as reasons for a particular event. It can
+be used in different parts of a sentence.\n
+Forming a Gerund – Points to Keep in Mind
+• Any verb can be turned into a gerund. Generally, a gerund is formed with the addition
+of ‘-Ing’ at the end of the base verb./n
+• If the verb ends in ‘e’, see to it that you remove the ‘e’ and then add ‘-Ing’ to the
+remaining part of the verb.\n
+• However, there are verbs which retain the ‘e’. This happens when the verb ends in ‘ee’.
+In this case, the ‘-Ing’ is just added to the end of the verb, just like other verbs.
+• For verbs ending in ‘ie’, you will have to replace the ‘ie’ with ‘y’ and then add ‘-Ing’ to
+the remaining part of the verb.\n
+• For monosyllabic verbs with a consonant-vowel-consonant format, what you have to
+do is double the final consonant and then add ‘-Ing’ to it.\n
+• For longer verbs that have the same format of a consonant-vowel-consonant, the
+final consonant has to be doubled only if the last syllable is stressed.
+How to Use Gerunds in a Sentence?\n
+A gerund can be used as a subject, a direct object or an indirect object in a sentence. In this
+case, it performs the role of a noun. It can also be employed as the object of a preposition. It
+also works as a present participle to indicate different continuous tenses. However, for a verb
+to act as a gerund, it has to act as a noun. Gerunds can also be used along with an object or
+a modifier, thereby forming gerund phrases.
+Look at the following sentences to see which is a gerund and which is not.\n
+• Remya is combing Ann’s hair.\n
+• Ashish has not been working for an hour.\n
+• I will be meeting my cousins next week.\n
+• We were watching a movie when they came home.\n
+In the above sentences, the words ‘combing’, ‘working’, ‘meeting’ and ‘watching’ are also in\n
+the form of verb + Ing, but they are present participles and are used to denote various tenses.\n
+What is infinitive?\n
+The infinitive is the base form of a verb. In English, when we talk about the infinitive we are usually referring to the present infinitive, which is the most common. There are, however, four other forms of the infinitive: the perfect infinitive, the perfect continuous infinitive, the continuous infinitive,  the passive infinitive.\n
+the to-infinitive = to + base the present infinitive has two forms:\n
+•	the zero infinitive = base\n
+The present infinitive base is the verb form you will find in a dictionary.\n
+To-infinitive	Zero infinitive\n
+to sit	sit\n
+to eat	eat\n
+to have	have\n
+to remember	remember\n
+The negative infinitive is formed by putting not in front of any form of the infinitive.\n
+Examples\n
+•	I decided not to go to London.\n
+•	He asked me not to be late.\n
+•	I'd like you not to sing so loudly.\n
+•	I'd rather not eat meat.\n
+•	I might not come.\n
+
+
+"
+        android:padding="10dp"
+        android:layout_margin="10dp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        >
+
+    </TextView>
+    </ScrollView>
+
+
+
+
+
+
+</LinearLayout>
+
+
+
+
+
+
+
+

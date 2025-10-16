@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:background="#3F51B5"
+    android:orientation="vertical"
+    android:layout_height="match_parent"
+    tools:context="app.my.learnenglish.noncount">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Count and non-count noun :"
+        android:layout_gravity="center"
+        android:textAlignment="center"
+        android:layout_marginTop="10dp"
+        android:textSize="8pt"
+        android:textStyle="bold"
+        android:textColor="#ff0000">
+
+    </TextView>
+    <ScrollView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_marginTop="10dp"
+            android:textColor="@color/white"
+            android:padding="10dp"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="A count noun is a noun that can be counted. It can also be singular or plural, and it can be used with a singular or plural verb.\n A noncount noun cannot be counted, cannot be plural, and cannot be used with a plural verb.\n The majority of English nouns are count nouns. \n Words like tree, mile, and suggestion are all count nouns and can be plural.\n You can say, The trees are tall, or Roger walked 10 miles, and Both of your suggestions are great.\n Things that cannot be separated into countable parts, like fun, anger, and electricity, are noncount nouns and cannot be plural.\n You cannot say, \n“We had funs yesterday” or His angers were powerful.\n \nYou can only say,  “We had fun yesterday,” and “His anger was powerful.\n The most difficult part of the count/noncount distinction is that some nouns can be count or noncount, depending on the specific meaning and context. For these words, each meaning is labeled separately, as shown in the dictionary entry for sugar, below.\n sugar
+a [noncount] :\n  A sweet substance usually in the form of white or brown crystals that comes from plants and is used to make foods sweeter.\n
+Would you pass the sugar, please?\n
+Do you take sugar in your coffee?\n
+a lump/cube/packet of sugar\n
+b [count] :  the amount of sugar in one spoonful, lump, packet, etc.\n
+Coffee with two sugars and milk, please.\n”">
+        </TextView>
+    </ScrollView>
+
+</LinearLayout>

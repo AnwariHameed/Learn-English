@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:background="#3F51B5"
+    android:orientation="vertical"
+    android:layout_height="match_parent"
+    tools:context="app.my.learnenglish.either">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Neither and Either"
+        android:textSize="8pt"
+        android:layout_gravity="center"
+        android:textAlignment="center"
+        android:textStyle="bold"
+        android:textColor="#ff0000"
+        android:layout_marginTop="10dp"
+        android:padding="10dp">
+
+    </TextView>
+    <ScrollView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="We use either plus a singular noun to mean this one or that one when we are talking about two things of the same kind like two drinks or two t-shirts.\n Either drink is fine. I like both kinds.\n We could go to either restaurant.\n Julie might buy either t-shirt.\n We use 'neither + a singular noun'' to mean 'not this one and also not that one' when we are talking about two things of the same kind.\nNeither drink is fine. John hates both of them.\nNeither restaurant is good. Let's go somewhere else.\n
+We use 'either of + plural noun' and 'neither of + plural noun' before a pronoun or a word like 'this' or 'the' or 'my.
+\nEither of my dresses is good. (= this dress is good and also that dress is good.)\n
+Either of us can get the key.\nNeither of my dresses will do. (both of my dresses are not good.)\n
+Neither of us will be on time.\nWe can use 'either' and 'neither' on their own when we have already said the noun.\n
+Which drink would you like? Either is fine.\n Which cake do you want? Neither! I'm going to have an apple.\n
+If we want to talk about two different things, we can use 'either + noun + or + noun'. We don't need to use 'of' in this case.\n
+Either coffee or tea is fine.\nWe could use either blue paint or red paint.\nShe will buy either some apples or some oranges.\n
+"
+            android:textStyle="bold"
+            android:padding="10dp"
+            android:textColor="@color/white"
+            android:layout_marginTop="10dp">
+
+        </TextView>
+    </ScrollView>
+
+</LinearLayout>

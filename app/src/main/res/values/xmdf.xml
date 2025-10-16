@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="dd">
+        <attr name="bg" format="color"></attr>
+        <attr name="tc" format="color"></attr>
+    </declare-styleable>
+
+
+
+</resources>

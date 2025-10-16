@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">Learn English</string>
+    <string-array name="headings">
+        <item> Gerund and Infinitives</item>
+        <item> Count and non-count Noun</item>
+        <item> Either and Neither</item>
+        <item> Articles</item>
+        <item> Subject Verb Agreement</item>
+        <item> Grammer Quiz</item>
+
+
+    </string-array>
+    <string-array name="descriptions">
+        <item>Click on the image to learn about more it.</item>
+        <item>Click on the image to learn more about it.</item>
+        <item>Click on the image to learn more about it.</item>
+        <item>Click on the image to learn more about it.</item>
+        <item>Click on the image to learn more about it.</item>
+        <item>Take the quiz</item>
+
+    </string-array>
+    <string-array name="gerund_title">
+        <item>Gerund and Infinitives</item>
+    </string-array>
+    <string-array name="Count_title">
+        <item>Count and non-count Noun</item>
+    </string-array>
+    <string-array name="either_title">
+        <item>Either and Neither</item>
+    </string-array>
+    <string-array name="article_title">
+        <item>Articles</item>
+    </string-array>
+    <string-array name="subject_title">
+        <item>Subject Verb Agreements</item>
+    </string-array>
+    <string-array name="quiz_title">
+        <item>Grammar Quiz</item>
+    </string-array>
+
+
+</resources>

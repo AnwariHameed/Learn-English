@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:background="#3F51B5"
+
+    android:layout_height="match_parent"
+    tools:context="app.my.learnenglish.article">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Definition of Articles"
+        android:layout_gravity="center"
+        android:textSize="8pt"
+        android:textColor="#ff0000"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        android:padding="10dp"
+        android:layout_marginTop="10dp">
+
+    </TextView>
+    <ScrollView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Articles are very important words in English and so is their knowledge. Articles are used before only nouns to limit or define their(nouns) uses in the context of the sentences. They impart effectiveness and accuracy to the nouns. In fact, articles are used as demonstrative adjectives and determiners before nouns.\n
+Types of Articles\n In English Grammar, Articles are of two types:\n
+1: Indefinite Article (A, An)\n 2: Definite Article (The)\nIndefinite Article\n
+Indefinite articles are articles as the name suggests denote something which not definite or specific. “A or An” is the Indefinite Articles, they are called indefinite articles because it usually leaves indefinite the person or thing is spoken of, such as A doctor (which means any doctor). \n
+The indefinite article is used before singular countable nouns, for eg, A book, An orange, and A girl.\n
+Definite Article\n Definite articles are articles that denote something which is definite or specific. “The” is the definite articles, they are called definite articles because it normally points out some particular person or thing, For e.g., He saw the doctor (that means he saw some particular doctor.)\n
+The definite article is used before singular countable nouns, plural countable nouns, and uncountable nouns, e.g., The book, the books, the milk.\n
+Indefinite Article	Definite Article
+Indefinite articles are articles as the name suggests
+denote something which not definite or specific.	Definite articles are the articles that denote something
+which is definite or specific.
+“A or An” is the Indefinite article.	“The” is the definite article.
+The indefinite article is used before singular countable nouns.	The definite article is used before singular countable nouns,
+plural countable nouns, and uncountable nouns.\n
+1: Uses of ‘A’ and ‘An’ \nThe Indefinite Articles ‘A’ and ‘And’ are used -\n
+2: ‘A’ is used before a word beginning with a consonant and with a vowel giving the sound of a consonant whereas the indefinite article ‘An’ is used before a word beginning with a vowel and with a mute ‘h’.\n
+3: When we talk of a thing or a person that is indefinite or that is mentioned for the first time we use indefinite articles.\n
+Used to express class(in the sense of ‘any’).\n
+Uses of ‘The’\nThe Definite Article is used -\n 1: When we talk about a particular person or thing, or one already referred to.\n
+2: When a singular noun is meant to represent a whole class.\n 3: Before some proper names.\n
+4: Before the names of certain books.\n 5: Before names of thing unique of their kinds.\n
+"
+   android:padding="10dp"
+        android:layout_marginTop="10dp"
+        android:textStyle="bold"
+        android:textColor="@color/white">
+
+    </TextView>
+    </ScrollView>
+
+
+</LinearLayout>
